@@ -4,41 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>centi · Compara precios en supermercados</title>
-<meta name="description" content="centi compara los precios de los supermercados de Colombia: busca un producto o escanea su código de barras y mira dónde está más barato.">
+<meta name="description" content="centi compara cada día los precios de Carulla, D1, Jumbo y Makro. Busca un producto, escanea su código de barras o arma tu lista y mira dónde está más barato.">
 <meta name="theme-color" content="#061428">
+<meta property="og:title" content="centi · Compara precios en supermercados">
+<meta property="og:description" content="Mira dónde está más barato tu mercado: Carulla, D1, Jumbo y Makro en una sola app.">
+<meta property="og:image" content="img/buscar.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
+<body class="home">
+<header class="hero-wrap">
+  <div class="wrap wide">
     <div class="bar">
       <a href="./"><img src="logo.svg" alt="centi" width="116" height="40"></a>
-      <nav aria-label="Principal"><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a></nav>
+      <nav aria-label="Principal"><a href="#funciones">Funciones</a><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a></nav>
     </div>
+
     <div class="hero">
-      <h1>Compara precios en supermercados</h1>
-      <p>Busca un producto o escanea su código de barras y mira en qué supermercado está más barato hoy.</p>
+      <div class="hero-text">
+        <p class="eyebrow">Compara precios en supermercados</p>
+        <h1>Mira dónde está más barato tu mercado</h1>
+        <p class="lead">centi revisa cada día los precios de <strong>Carulla, D1, Jumbo y Makro</strong>.
+          Busca un producto, escanea su código de barras o arma tu lista: te mostramos dónde ahorras.</p>
+        <div class="stores" role="group" aria-label="Descarga">
+          <span class="store-btn" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>
+            <span><small>Muy pronto en</small>App Store</span>
+          </span>
+          <span class="store-btn" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l9.5-8.5z"/><path d="M5 3.5l12 7-2.5 2"/><path d="M5 20.5l12-7"/></svg>
+            <span><small>Muy pronto en</small>Google Play</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg class="drone" viewBox="-40 -4 80 150">
+          <defs>
+            <linearGradient id="haz" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2EC4F1" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#2EC4F1" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path class="beam" d="M0,18 L-38,146 L38,146 Z" fill="url(#haz)"/>
+          <g class="body">
+            <path d="M-13,11.1 L-5,9.5 L-5,15.5 L-11.6,14.5 Z" fill="#EAF7FD"/>
+            <path d="M13,11.1 L5,9.5 L5,15.5 L11.6,14.5 Z" fill="#EAF7FD"/>
+            <path d="M-10.6,12.5 H-7.2 M10.6,12.5 H7.2" stroke="#2EC4F1" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M0,5.5 L7,12.5 L0,19.5 L-7,12.5 Z" fill="#EAF7FD"/>
+            <path d="M0,5.5 L7,12.5 L-7,12.5 Z" fill="#FFFFFF"/>
+            <circle cx="0" cy="12.5" r="4.5" fill="#0B2545"/>
+            <circle class="lens" cx="0" cy="12.5" r="3.2" fill="#2EC4F1"/>
+            <circle cx="-1.1" cy="11.4" r="1.1" fill="#FFFFFF"/>
+          </g>
+        </svg>
+        <div class="phone hero-phone"><img src="img/buscar.jpg" alt="" width="518" height="1120"></div>
+        <div class="price-tag"><span>Mejor precio</span><strong>$6.300</strong></div>
+      </div>
     </div>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="grid">
-    <div class="card"><h2>Busca o escanea</h2><p>El mismo producto en Carulla, D1, Jumbo y Makro, del más barato al más caro.</p></div>
-    <div class="card"><h2>Canasta familiar</h2><p>Cuánto cuesta la canasta básica del mes en cada supermercado, para tu número de personas.</p></div>
-    <div class="card"><h2>Tus listas</h2><p>Arma tu lista de mercado y, si quieres, te avisamos cuando un producto baje de precio.</p></div>
-    <div class="card"><h2>Cerca de ti</h2><p>Mira qué supermercados tienes cerca. Tu ubicación se queda en tu teléfono.</p></div>
-  </div>
-  <p>centi no pide cuenta ni datos personales. Los precios son los que cada supermercado
-     publica en su tienda en línea y se actualizan una vez al día.</p>
-  <p><a href="soporte.html">Preguntas frecuentes y soporte</a> · <a href="privacidad.html">Política de privacidad</a></p>
+<main>
+  <section id="funciones" class="wrap wide section">
+    <h2 class="section-title">Todo tu mercado, en un vistazo</h2>
+    <p class="section-lead">El mismo producto en cada supermercado, del más barato al más caro.</p>
+    <div class="features">
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <h3>Compara precios</h3>
+        <p>Busca un producto y míralo en Carulla, D1, Jumbo y Makro, con cuánto ahorras en cada uno.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3M7 8v8M10 8v8M13 8v8M16 8v8"/></svg>
+        <h3>Escanea el código</h3>
+        <p>En la tienda, apunta la cámara al código de barras y mira su precio en los demás supermercados.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18l-2 11H5z"/><path d="M8 9l4-6 4 6M9 13v4M15 13v4"/></svg>
+        <h3>Canasta familiar</h3>
+        <p>Cuánto cuesta la canasta básica del mes en cada supermercado, para el número de personas de tu hogar.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>
+        <h3>Tus listas</h3>
+        <p>Arma tu lista de mercado con el precio de cada producto y marca lo que ya compraste.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg>
+        <h3>Avisos de bajas</h3>
+        <p>Si quieres, te avisamos cuando baje de precio algo de tus listas. Máximo una vez al día.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <h3>Cerca de ti</h3>
+        <p>Mira qué supermercados tienes cerca y a qué distancia, sin que tu ubicación salga del teléfono.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="showcase-wrap">
+    <div class="wrap wide section">
+      <h2 class="section-title">Hecha para el día a día</h2>
+      <div class="showcase">
+        <figure><div class="phone"><img src="img/canasta.jpg" alt="Pantalla de la canasta familiar: total del mes por supermercado y canasta mixta con lo más barato de cada tienda" width="518" height="1120" loading="lazy"></div>
+          <figcaption>La canasta del mes, tienda por tienda</figcaption></figure>
+        <figure><div class="phone"><img src="img/cerca.jpg" alt="Tarjeta de supermercados cerca: la sede más cercana de cada cadena con su distancia" width="518" height="1120" loading="lazy"></div>
+          <figcaption>Los supermercados que tienes cerca</figcaption></figure>
+        <figure><div class="phone"><img src="img/lista.jpg" alt="Una lista de mercado con tres productos, su supermercado y su precio" width="518" height="1120" loading="lazy"></div>
+          <figcaption>Tu lista con el mejor precio</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wide section">
+    <h2 class="section-title">Tus datos se quedan contigo</h2>
+    <div class="promises">
+      <div><strong>Sin cuentas</strong><p>No te pedimos nombre, correo ni contraseña.</p></div>
+      <div><strong>En tu teléfono</strong><p>Tus listas, búsquedas y ubicación no salen de él.</p></div>
+      <div><strong>Precios públicos</strong><p>Los que cada supermercado publica en línea, actualizados cada día.</p></div>
+    </div>
+    <p class="center"><a href="privacidad.html">Lee la política de privacidad</a></p>
+  </section>
+
+  <section class="cta">
+    <div class="wrap wide">
+      <svg class="cta-drone" viewBox="-14 4 28 17" aria-hidden="true">
+        <path d="M-13,11.1 L-5,9.5 L-5,15.5 L-11.6,14.5 Z" fill="#EAF7FD"/><path d="M13,11.1 L5,9.5 L5,15.5 L11.6,14.5 Z" fill="#EAF7FD"/>
+        <path d="M0,5.5 L7,12.5 L0,19.5 L-7,12.5 Z" fill="#EAF7FD"/><circle cx="0" cy="12.5" r="4.5" fill="#0B2545"/><circle cx="0" cy="12.5" r="3.2" fill="#2EC4F1"/>
+      </svg>
+      <h2>Muy pronto en tu teléfono</h2>
+      <p>centi estará disponible para iPhone y Android. ¿Preguntas o ideas? Escríbenos a
+        <a href="mailto:soporte@centi-co.com">soporte@centi-co.com</a>.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a>
-    <p>© 2026 centi. Colombia.</p>
+  <div class="wrap wide">
+    <a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a><a href="mailto:soporte@centi-co.com">soporte@centi-co.com</a>
+    <p>© 2026 centi. Colombia. Carulla, D1, Jumbo y Makro son marcas de sus dueños; centi no está afiliada a ellos.</p>
   </div>
 </footer>
 </body>
