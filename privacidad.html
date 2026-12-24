@@ -29,7 +29,8 @@
       <li>centi no tiene cuentas: no te pedimos nombre, correo, teléfono ni contraseña.</li>
       <li>Tus listas, búsquedas recientes y ubicación se quedan en tu teléfono.</li>
       <li>Si activas los avisos de bajas de precio, guardamos un identificador de notificaciones
-          de tu teléfono y los códigos de barras de los productos de tus listas. Nada más.</li>
+          de tu teléfono, los códigos de barras de los productos de tus listas y los de los
+          productos que abriste en los últimos 7 días. Nada más.</li>
       <li>Medimos qué funciones se usan con métricas anónimas y mostramos anuncios de Google AdMob.</li>
       <li>No vendemos datos.</li>
     </ul>
@@ -44,6 +45,7 @@
   <ul>
     <li>Tus listas de compras y los productos que agregas.</li>
     <li>Tus búsquedas recientes.</li>
+    <li>Los productos que abres en detalle en los últimos 7 días (su código de barras y el día).</li>
     <li>El radio que eliges en “Supermercados cerca de ti” y tu preferencia de avisos.</li>
     <li>Copias temporales de la lista de supermercados y de sus sedes, para que la app cargue más rápido.</li>
   </ul>
@@ -69,12 +71,15 @@
   <p>Solo si aceptas los avisos, la app envía a nuestro servidor:</p>
   <ul>
     <li>el identificador de notificaciones que Apple o Google asignan a la app en tu teléfono
-        (a través del servicio de notificaciones de Expo), y</li>
-    <li>los códigos de barras de los productos de tus listas.</li>
+        (a través del servicio de notificaciones de Expo),</li>
+    <li>los códigos de barras de los productos de tus listas, y</li>
+    <li>los códigos de barras de los productos que abriste en detalle en los últimos 7 días,
+        con el día en que los viste. Pasados 7 días sin volver a abrirlo, ese producto deja
+        de contar y se borra de nuestro servidor.</li>
   </ul>
-  <p>No incluye tu nombre, tus listas ni tu ubicación. Una vez al día comparamos el precio de
-     esos productos con el del día anterior y, si alguno bajó, te enviamos una sola
-     notificación. Para enviarla, el texto del aviso (nombre del producto, precio y
+  <p>No incluye tu nombre, tus listas, tus búsquedas ni tu ubicación. Una vez al día
+     comparamos el precio de esos productos con el del día anterior y, si alguno bajó, te
+     enviamos una sola notificación (primero los de tus listas). Para enviarla, el texto del aviso (nombre del producto, precio y
      supermercado) pasa por Expo y por el servicio de notificaciones de Apple o Google.</p>
   <p>Al apagar los avisos en el menú de la app se borra tu registro de nuestro servidor. Si
      desinstalas la app o quitas el permiso sin apagarlos, el registro se borra la próxima
